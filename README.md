@@ -114,7 +114,7 @@ wrangler pages publish . --project-name=skhealth
 ### Submitting to Search Engines
 
 1. **Google Search Console**: [search.google.com/search-console](https://search.google.com/search-console)
-2. Submit sitemap: `https://skhealth.github.io/sitemap.xml`
+2. Submit sitemap: `https://skhealth.co.in/sitemap.xml`
 
 ## 🔒 Security
 
